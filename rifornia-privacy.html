@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informativa privacy di Rifornia - prezzi dei carburanti dai dati ufficiali del MIMIT">
+    <title>Informativa privacy - Rifornia</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-color: #0B1F2A;
+            --secondary-color: #4A90A4;
+            --background-color: #F6F3EE;
+            --card-bg: #FFFFFF;
+            --text-color: #333333;
+            --text-light: #666666;
+            --border-radius: 12px;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif; line-height: 1.8; color: var(--text-color); background: var(--background-color); padding: 20px; }
+        .container { background: var(--card-bg); padding: 50px; border-radius: var(--border-radius); box-shadow: var(--shadow); max-width: 900px; margin: 0 auto; }
+        .back-link { display: inline-block; margin-bottom: 30px; color: var(--secondary-color); text-decoration: none; font-weight: 500; }
+        .back-link:hover { text-decoration: underline; }
+        h1 { color: var(--primary-color); font-size: 2rem; margin-bottom: 10px; }
+        .date { color: var(--text-light); font-size: 0.9rem; margin-bottom: 30px; }
+        h2 { color: var(--primary-color); font-size: 1.5rem; margin-top: 35px; margin-bottom: 15px; padding-bottom: 8px; border-bottom: 2px solid var(--secondary-color); }
+        h3 { color: var(--primary-color); font-size: 1.2rem; margin-top: 25px; margin-bottom: 10px; }
+        p { margin-bottom: 15px; color: var(--text-light); }
+        ul, ol { margin-left: 25px; margin-bottom: 15px; color: var(--text-light); }
+        li { margin-bottom: 8px; }
+        .highlight { background: rgba(74, 144, 164, 0.1); padding: 20px; border-radius: var(--border-radius); border-left: 5px solid var(--secondary-color); margin: 20px 0; }
+        .warning { background: rgba(246, 166, 35, 0.1); padding: 20px; border-radius: var(--border-radius); border-left: 5px solid #F6A623; margin: 20px 0; }
+        .contact { background: var(--background-color); padding: 25px; border-radius: var(--border-radius); margin: 30px 0; text-align: center; }
+        .contact h2 { margin-top: 0; border-bottom: none; }
+        .contact p { color: var(--text-color); }
+        .lang-switch { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; }
+        .lang-switch button { padding: 10px 24px; margin: 0 5px; background: var(--secondary-color); color: white; border: none; border-radius: 25px; cursor: pointer; font-size: 0.9rem; font-weight: 600; transition: var(--transition); }
+        .lang-switch button:hover { background: var(--primary-color); transform: translateY(-2px); }
+        .lang-switch button.active { background: var(--primary-color); }
+        .footer { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(0, 0, 0, 0.1); color: var(--text-light); }
+        .lang-it, .lang-en { display: none; }
+        .lang-it.active, .lang-en.active { display: block; }
+        @media (max-width: 600px) {
+            .container { padding: 30px 20px; }
+            h1 { font-size: 1.5rem; }
+            h2 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Torna al sito</a>
+        <div class="lang-switch">
+            <button onclick="switchLang('it')" class="active" id="btn-it">🇮🇹 Italiano</button>
+            <button onclick="switchLang('en')" id="btn-en">🇺🇸 English</button>
+        </div>
+
+        <div class="lang-it active" id="content-it">
+            <h1>Informativa privacy — Rifornia</h1>
+            <p class="date">Ultimo aggiornamento: 24 dicembre 2026</p>
+
+            <div class="highlight">
+                <p><strong>In breve.</strong> Rifornia non ha account e non raccoglie il tuo nome, la tua email o il tuo numero. La posizione serve a trovare i distributori vicini: le coordinate vengono inviate al servizio Osservaprezzi del Ministero per ottenere i prezzi della zona, e non vengono conservate da noi. L'app mostra pubblicità tramite Google AdMob, previo tuo consenso.</p>
+            </div>
+
+            <h2>1. Chi siamo</h2>
+            <p>Rifornia è sviluppata da Matteo Masin (teothxproject). L'app mostra i prezzi dei carburanti dei distributori italiani a partire dai dati pubblici del Ministero delle Imprese e del Made in Italy (MIMIT).</p>
+
+            <h2>2. Nessun account, nessuna registrazione</h2>
+            <p>Per usare Rifornia non devi registrarti. Non chiediamo né raccogliamo nome, cognome, indirizzo email, numero di telefono o qualunque altro dato che ti identifichi direttamente.</p>
+
+            <h2>3. La posizione</h2>
+            <p>Se concedi il permesso, l'app usa la posizione del dispositivo per due scopi: mostrarti i distributori vicini e calcolare quanto sono lontani.</p>
+            <p>Per ottenere i prezzi aggiornati, <strong>le coordinate della zona in cui ti trovi vengono inviate al servizio Osservaprezzi del Ministero</strong> (<code>carburanti.mise.gov.it</code>), che risponde con i prezzi dei distributori di quell'area. È una chiamata necessaria al funzionamento dell'app.</p>
+            <p>Noi <strong>non conserviamo</strong> la tua posizione su nessun server: non abbiamo server. Il trattamento da parte del Ministero è regolato dalle informative del Ministero stesso.</p>
+            <p>Puoi usare Rifornia anche senza concedere la posizione: in quel caso puoi sfogliare i distributori per regione, provincia e comune.</p>
+
+            <h2>4. Le mappe</h2>
+            <p>Le mappe sono fornite da Google Maps. Per disegnare la mappa, Google riceve i dati necessari alla visualizzazione secondo le proprie condizioni e la propria informativa privacy.</p>
+
+            <h2>5. Pubblicità</h2>
+            <p>L'app è gratuita e mostra annunci tramite <strong>Google AdMob</strong>.</p>
+            <p>Al primo avvio, nei Paesi in cui è richiesto, ti viene chiesto il consenso tramite il modulo ufficiale di Google (User Messaging Platform). La tua scelta determina se gli annunci sono personalizzati o meno. Puoi <strong>cambiarla in qualsiasi momento</strong> da <em>Impostazioni → Privacy e pubblicità → Preferenze sul consenso</em>.</p>
+            <p>Per erogare gli annunci, Google e i suoi partner possono trattare identificativi del dispositivo e dati d'uso secondo le proprie informative. Non trasmettiamo noi alcun dato agli inserzionisti.</p>
+
+            <h2>6. Cosa resta sul tuo dispositivo</h2>
+            <p>Restano salvati solo sul telefono, e non vengono inviati a noi né a terzi:</p>
+            <ul>
+                <li>le tue preferenze (carburante, self o servito, raggio di ricerca, lingua, tema);</li>
+                <li>i distributori che hai segnato come preferiti;</li>
+                <li>una copia locale dell'elenco dei distributori e dei prezzi, per non doverla riscaricare a ogni avvio;</li>
+                <li>i dati che alimentano il widget nella schermata home, in un contenitore condiviso fra l'app e il widget.</li>
+            </ul>
+            <p>Disinstallando l'app, tutto questo viene eliminato dal dispositivo.</p>
+
+            <h2>7. CarPlay e Android Auto</h2>
+            <p>Quando colleghi il telefono all'auto, l'app usa la posizione per tenere aggiornati distanze ed elenco mentre guidi. Valgono le stesse regole descritte sopra: nessuna conservazione da parte nostra.</p>
+
+            <h2>8. Da dove vengono i prezzi</h2>
+            <p>I prezzi e gli indirizzi dei distributori provengono dall'archivio pubblico del MIMIT e dal servizio Osservaprezzi. Sono comunicati dai gestori degli impianti: possono contenere errori o non essere aggiornati. L'app segnala i prezzi comunicati troppo tempo fa e li esclude dai suggerimenti, ma non può garantirne l'esattezza.</p>
+
+            <h2>9. Bambini</h2>
+            <p>Rifornia non è rivolta ai minori di 13 anni e non raccoglie consapevolmente dati che li riguardino.</p>
+
+            <h2>10. I tuoi diritti</h2>
+            <p>Poiché non raccogliamo dati personali che ti identifichino e non abbiamo server, non esistono archivi nostri da consultare, correggere o cancellare. Per i dati trattati da Google in relazione alla pubblicità e alle mappe puoi esercitare i tuoi diritti direttamente presso Google, e revocare il consenso dalle impostazioni dell'app.</p>
+
+            <h2>11. Modifiche</h2>
+            <p>Questa informativa può essere aggiornata. La data in cima indica l'ultima revisione.</p>
+
+            <div class="contact">
+                <h2>Contatti</h2>
+                <p>Per domande su questa informativa:</p>
+                <p><strong>Rifornia</strong></p>
+                <p>Email: rifornia@teothxproject.net</p>
+            </div>
+
+            <p class="footer">© 2026 teothxproject. Tutti i diritti riservati.</p>
+        </div>
+
+        <div class="lang-en" id="content-en">
+            <h1>Privacy Policy — Rifornia</h1>
+            <p class="date">Last updated: 24 December 2026</p>
+
+            <div class="highlight">
+                <p><strong>In short.</strong> Rifornia has no accounts and does not collect your name, email or phone number. Location is used to find nearby filling stations: your coordinates are sent to the Italian Ministry's fuel price service to obtain prices for the area, and we do not store them. The app shows adverts through Google AdMob, subject to your consent.</p>
+            </div>
+
+            <h2>1. Who we are</h2>
+            <p>Rifornia is developed by Matteo Masin (teothxproject). The app shows fuel prices for Italian filling stations, based on public data from the Italian Ministry of Enterprises and Made in Italy (MIMIT).</p>
+
+            <h2>2. No account, no sign-up</h2>
+            <p>You do not need to register to use Rifornia. We neither ask for nor collect your name, email address, phone number, or any other directly identifying information.</p>
+
+            <h2>3. Location</h2>
+            <p>If you grant permission, the app uses your device location for two purposes: showing nearby filling stations and working out how far away they are.</p>
+            <p>To obtain up-to-date prices, <strong>the coordinates of the area you are in are sent to the Ministry's fuel price service</strong> (<code>carburanti.mise.gov.it</code>), which replies with the prices of stations in that area. This call is necessary for the app to work.</p>
+            <p>We <strong>do not store</strong> your location on any server: we have no servers. Processing by the Ministry is governed by the Ministry's own notices.</p>
+            <p>You can use Rifornia without granting location access: in that case you can browse stations by region, province and town.</p>
+
+            <h2>4. Maps</h2>
+            <p>Maps are provided by Google Maps. To draw the map, Google receives the data needed to render it, under its own terms and privacy policy.</p>
+
+            <h2>5. Advertising</h2>
+            <p>The app is free and shows adverts through <strong>Google AdMob</strong>.</p>
+            <p>On first launch, in countries where this is required, you are asked for consent through Google's official form (User Messaging Platform). Your choice determines whether adverts are personalised. You can <strong>change it at any time</strong> under <em>Settings → Privacy and ads → Consent preferences</em>.</p>
+            <p>To serve adverts, Google and its partners may process device identifiers and usage data under their own notices. We do not transmit any data to advertisers ourselves.</p>
+
+            <h2>6. What stays on your device</h2>
+            <p>The following is saved on your phone only, and is sent neither to us nor to third parties:</p>
+            <ul>
+                <li>your preferences (fuel type, self-service or attended, search radius, language, theme);</li>
+                <li>the stations you marked as favourites;</li>
+                <li>a local copy of the station and price list, so it need not be downloaded at every launch;</li>
+                <li>the data that feeds the home screen widget, in a container shared between the app and the widget.</li>
+            </ul>
+            <p>Uninstalling the app removes all of this from your device.</p>
+
+            <h2>7. CarPlay and Android Auto</h2>
+            <p>When you connect your phone to the car, the app uses location to keep distances and the list current while you drive. The same rules described above apply: nothing is stored by us.</p>
+
+            <h2>8. Where the prices come from</h2>
+            <p>Prices and station addresses come from the MIMIT public archive and the Osservaprezzi service. They are reported by the station operators and may contain errors or be out of date. The app flags prices reported too long ago and leaves them out of its recommendations, but cannot guarantee their accuracy.</p>
+
+            <h2>9. Children</h2>
+            <p>Rifornia is not directed at children under 13 and does not knowingly collect data relating to them.</p>
+
+            <h2>10. Your rights</h2>
+            <p>Because we collect no personal data identifying you and operate no servers, there are no records of ours to access, correct or delete. For data processed by Google in connection with advertising and maps you may exercise your rights directly with Google, and you may withdraw consent from the app's settings.</p>
+
+            <h2>11. Changes</h2>
+            <p>This notice may be updated. The date at the top shows the latest revision.</p>
+
+            <div class="contact">
+                <h2>Contacts</h2>
+                <p>For questions about this Privacy Policy:</p>
+                <p><strong>Rifornia</strong></p>
+                <p>Email: rifornia@teothxproject.net</p>
+            </div>
+
+            <p class="footer">© 2026 teothxproject. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Nascondi tutto
+            document.getElementById('content-it').classList.remove('active');
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('btn-it').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+            
+            // Mostra la lingua selezionata
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            // Aggiorna attributo lang del body
+            document.documentElement.lang = lang;
+        }
+    </script>
+</body>
+</html>
