@@ -11,6 +11,7 @@ const translations = {
     "apps.title": "Le Nostre App",
     "apps.subtitle": "Scegli l'app perfetta per le tue esigenze",
     "apps.juliancalDesc": "Calcola il Giorno Giuliano e genera codici lotto. Essenziale per produzione e logistica.",
+    "apps.wordarcDesc": "Tastiera per iPhone con gesti a segmenti, ricerca emoji e suggerimenti in cinque lingue.",
     "apps.adlensDesc": "Lens per analizzare e confrontare annunci pubblicitari. Strumento potente per marketing.",
     "apps.discover": "Scopri di più →",
     "store.appStore": "Download su<br><strong>App Store</strong>",
@@ -102,6 +103,7 @@ const translations = {
     "apps.title": "Our Apps",
     "apps.subtitle": "Choose the perfect app for your needs",
     "apps.juliancalDesc": "Calculate Julian Day and generate batch codes. Essential for production and logistics.",
+    "apps.wordarcDesc": "An iPhone keyboard with multi-stroke typing, emoji search and suggestions in five languages.",
     "apps.adlensDesc": "Lens to analyze and compare ads. Powerful tool for marketing.",
     "apps.discover": "Discover more →",
     "store.appStore": "Download on<br><strong>App Store</strong>",
@@ -207,6 +209,10 @@ function setLanguage(lang) {
 }
 
 function applyTranslations() {
+  document.querySelectorAll('[data-wordarc-page]').forEach(wordArcLink => {
+    const suffix = ['it', 'fr', 'de', 'es'].includes(currentLang) ? '-' + currentLang : '';
+    wordArcLink.href = 'wordarc/index' + suffix + '.html';
+  });
   const t = translations[currentLang];
   const elements = document.querySelectorAll('[data-i18n]');
   
