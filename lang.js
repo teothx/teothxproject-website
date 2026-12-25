@@ -12,6 +12,7 @@ const translations = {
     "apps.subtitle": "Scegli l'app perfetta per le tue esigenze",
     "apps.juliancalDesc": "Calcola il Giorno Giuliano e genera codici lotto. Essenziale per produzione e logistica.",
     "apps.wordarcDesc": "Tastiera per iPhone con gesti a segmenti, ricerca emoji e suggerimenti in cinque lingue.",
+    "apps.archeryDesc": "Per chi tira con l'arco: segna le frecce, segui i progressi e tieni in ordine gare e record. In arrivo su App Store e Google Play.",
     "apps.adlensDesc": "Lens per analizzare e confrontare annunci pubblicitari. Strumento potente per marketing.",
     "apps.discover": "Scopri di più →",
     "store.appStore": "Download su<br><strong>App Store</strong>",
@@ -104,6 +105,7 @@ const translations = {
     "apps.subtitle": "Choose the perfect app for your needs",
     "apps.juliancalDesc": "Calculate Julian Day and generate batch codes. Essential for production and logistics.",
     "apps.wordarcDesc": "An iPhone keyboard with multi-stroke typing, emoji search and suggestions in five languages.",
+    "apps.archeryDesc": "For archers: record your arrows, follow your progress and keep competitions and personal bests in order. Coming to the App Store and Google Play.",
     "apps.adlensDesc": "Lens to analyze and compare ads. Powerful tool for marketing.",
     "apps.discover": "Discover more →",
     "store.appStore": "Download on<br><strong>App Store</strong>",
@@ -212,6 +214,9 @@ function applyTranslations() {
   document.querySelectorAll('[data-wordarc-page]').forEach(wordArcLink => {
     const suffix = ['it', 'fr', 'de', 'es'].includes(currentLang) ? '-' + currentLang : '';
     wordArcLink.href = 'wordarc/index' + suffix + '.html';
+  });
+  document.querySelectorAll('[data-archery-page]').forEach(link => {
+    link.href = 'https://archeryarena.xyz/' + (currentLang === 'en' ? 'en/' : '');
   });
   const t = translations[currentLang];
   const elements = document.querySelectorAll('[data-i18n]');
